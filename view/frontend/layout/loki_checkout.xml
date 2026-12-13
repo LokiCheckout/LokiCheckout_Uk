@@ -5,7 +5,11 @@
             <block
                 name="loki-checkout-uk.script.component-extender.uk-postcode-mask"
                 template="LokiCheckout_Uk::script/component-extender/uk-postcode-mask.phtml"
-            />
+            >
+                <arguments>
+                    <argument name="csp_utilities" xsi:type="boolean">true</argument>
+                </arguments>
+            </block>
         </referenceBlock>
     </body>
 </page>

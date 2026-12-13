@@ -1,4 +1,11 @@
-<script>
+<?php
+declare(strict_types=1);
+
+$cspMarker = $block->getData('csp_marker');
+?>
+<script<?php if ($cspMarker): ?>
+    data-csp-utilities="<?= $escaper->escapeHtmlAttr($cspMarker->getToken()) ?>"
+<?php endif; ?>>
     LokiComponentExtender.extend('LokiCheckoutComponent', 'UkPostcodeMaskMixin', () => {
         return {
             ukPostcodeMask(input) {
